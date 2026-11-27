@@ -1,4 +1,6 @@
-import tkinter as tk  # Importar las herramientas gráficas y le asigna el alias tk
+import tkinter as tk  
+# Importar las herramientas gráficas y le asigna el alias tk tamaño
+
 
 ventana = tk.Tk()  # Crear una sola ventana raíz
 ventana.title("Mi primera ventana")  # Texto de la barra de título
